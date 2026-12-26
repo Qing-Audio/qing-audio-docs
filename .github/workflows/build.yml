@@ -43,10 +43,11 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
 
-      - name: Build Sphinx documentation
+      - name: Build Sphinx documentation (en + zh_CN)
         run: |
           cd docs
-          make html
+          sphinx-build -b html source build/html -W --keep-going
+          sphinx-build -b html source_zh_CN build/html/zh_CN -W --keep-going
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

@@ -13,4 +13,5 @@ hide-toc: true
 :maxdepth: 2
 00-projects/index
 01-distribution/index
+02-tech-stack/index
 ```

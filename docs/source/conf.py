@@ -83,6 +83,7 @@ html_css_files = [
 ]
 html_js_files = [
         "print-expand.js",
+        "locale-redirect.js",
 ]
 html_theme_options = {
     # github config here,
